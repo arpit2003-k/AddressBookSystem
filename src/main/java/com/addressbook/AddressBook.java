@@ -9,12 +9,13 @@ public class AddressBook {
 
     public void addContact(Contact contact) {
         contactList.add(contact);
+        System.out.println("Added the contact in the Address book Sucessfully");
     }
 
     public void displayContacts() {
 
         if(contactList.isEmpty()) {
-            System.out.println("No contacts available");
+            System.out.println("No contacts available.");
             return;
         }
 
